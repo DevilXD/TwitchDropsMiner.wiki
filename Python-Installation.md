@@ -1,5 +1,3 @@
-# Python Installation
-
 This is a guide explaining how to install Python on your machine. Despite sounding simple, there is a couple of steps that need to be done as early as the installation, to avoid problems later on.
 
 You can obtain a Python installer here: https://www.python.org/downloads/
@@ -30,4 +28,4 @@ That's it! The installation should finish shortly after. On the final screen, yo
 
 ## Final note
 
-As the installer alters the PATH variable, an `explorer.exe` process restart is required for these changes to take an effect. You can do so from the Task Manager if you know how, but otherwise, a simple computer reboot/restart works just fine for this purpose. Make sure you don't want to install any other software that'd alter the PATH variable (such as Git) beforehand, to avoid having to repeat this procedure.
+As the installer alters the PATH variable, an `explorer.exe` process restart is required for these changes to take an effect. You can do so from the Task Manager if you know how, but otherwise, a simple computer reboot/restart works just fine for this purpose. Make sure you don't want to install any other software that'd alter the PATH variable (such as [Git](https://github.com/DevilXD/TwitchDropsMiner/wiki/Git-Installation)) beforehand, to avoid having to repeat this procedure.
