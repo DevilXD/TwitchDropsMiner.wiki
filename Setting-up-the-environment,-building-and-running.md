@@ -5,7 +5,7 @@ In order to setup the development environment for the application, you'll need t
 - [Git Installation](https://github.com/DevilXD/TwitchDropsMiner/wiki/Git-Installation)
 - [Python Installation](https://github.com/DevilXD/TwitchDropsMiner/wiki/Python-Installation)
 
-Continuing past this point, you should have both of them installed, with the configuration and steps explained in each guide.
+Continuing past this point, you should have both of them installed with the configuration and steps explained in each guide, and your computer should be restarted (see the "Final note" section in either of the two guides above for details). 
 
 # Setup the environment
 
