@@ -8,7 +8,7 @@ The miner provides a way to dump all of the operational inventory information in
 
 The dump is anonymized and stripped from sensitive data during creation, which means it does not contain your username, user ID, or any information that'd let someone else access your account, making it safe to upload publicly for inspection. This is usually only needed when reporting an issue in the repository, and you'd be asked to provide one.
 
-Please note that Github may prevent you from uploading the dump file - if that happens, simply use a compression tool (ex. [7Zip](https://www.7-zip.org/)) to compress the file first, and it should work.
+Please note that Github may prevent you from uploading the dump file directly - if that happens, simply use a compression tool (ex. [7Zip](https://www.7-zip.org/)) to compress the file first, and it should work.
 
 ## Creating an inventory dump
 
