@@ -17,3 +17,4 @@ To create the dump, you'll need to run the miner with the `--dump` argument to i
 - Universally from a console: When entering a command to run the miner, simply add the argument at the end of the command.  
 - Via shortcut on Windows: You can create a shortcut to the miner, and then edit it so that it's start path includes the argument.  
 
+When ran with that option, the miner should open as usual, load in the inventory state, and then automatically close afterwards. Once that happens, you should be able to find a `dump.dat` file in the miner's folder, for you to upload.
