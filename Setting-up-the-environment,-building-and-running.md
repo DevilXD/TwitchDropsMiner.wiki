@@ -43,7 +43,13 @@ Once you have the source code, run `setup_env.bat`. This will create an `env` fo
 
 ## Linux
 
-Once you have the source code, open a terminal window and use the `cd` command to navigate to the location of the source code. After that, run `./setup_env.sh`. This will create an `env` folder next to the source code files, and install all required Python packages inside it.
+Once you have the source code, open a terminal window and use the `cd` command to navigate to the location of the source code.
+After that, run `./setup_env.sh`. This will create an `env` folder next to the source code files, and install all required Python packages inside it.
+
+## macOS
+
+Once you have the source code, open a terminal window and use the `cd` command to navigate to the location of the source code.
+After that, run `python3 -m venv env && source env/bin/activate && pip install -r requirements.txt`. This will create an `env` folder and install all required Python packages inside it.
 
 ---
 
@@ -57,6 +63,10 @@ Run `run_dev.bat` to start the development build from source code. Starting with
 
 First, run `source ./env/bin/activate` to activate the Python virtual environment. Then, run `python3 main.py` to start the application with a console. Alternatively, you can run `./env/bin/python3 main.py` to start the application directly inside the virtual environment, but without prior activation.
 
+## macOS
+
+First, run `source env/bin/activate` to activate the Python virtual environment. Then, run `python3 main.py` to start the application with a console. Alternatively, you can run `env/bin/python3 main.py` to start the application directly inside the virtual environment, but without prior activation.
+
 ---
 
 # Building an executable
@@ -68,6 +78,15 @@ If you'd want to build an executable, run `build.bat` - this will create a `dist
 ## Linux
 
 If you'd want to build an executable, run `./build.sh` - this will create a `dist` folder with the resulting executable inside. PyInstaller will be automatically installed into the environment (`env` folder) on the first build attempt.
+
+## macOS
+
+To build the standalone `.app` bundle:
+
+1. Ensure your virtual environment is activated (`source env/bin/activate`).
+2. Install PyInstaller: `pip install pyinstaller`.
+3. Run the build command: `pyinstaller build.spec`.
+4. The resulting application will be placed in the `dist` folder as `Twitch Drops Miner (by DevilXD).app`.
 
 ---
 
