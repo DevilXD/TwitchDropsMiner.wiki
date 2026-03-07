@@ -35,6 +35,7 @@ sudo apt install git python3-tk python3-pip python3-venv libayatana-appindicator
 To set up the development environment, you will need to install both Git and Python 3 with tkinter support.
 
 The easiest way to install Git is to open the Terminal app and simply type `git`. If it is not already installed, macOS will prompt you to install the "Command Line Developer Tools". Just click "Install" and follow the on-screen instructions.
+
 You can also trigger this prompt by running:
 
 ```sh
