@@ -1,3 +1,28 @@
+# The "Cannot connect to Twitch, retrying in X seconds..." message
+
+This signifies the miner is unable the reach the `twitch.tv` site at this time. This can have several causes:
+
+- Your internet connection is down, usually due to restarting the router or not having Wi-Fi turned on.  
+- The miner is actively being blocked by other software - the usual culprit can be either Antivirus or Firewall, Adblockers (Pi-hole, Adguard, etc.), but also any Proxy and Relay-related software. The URL that's being blocked is displayed at the end of the message - check the software logs to see if that URL is being affected. You can also try temporarily disabling the software, to confirm that's really what's causing the issue.
+- On rare occasions, the entire Twitch site is down, which can also cause this message to appear.
+
+Getting this message a few times, usually is nothing to worry about. However, if you're consistently getting this message, even after restarting the miner, see if you can access the https://twitch.tv site from your browser, and watch streams / progress drops normally. If you can, it's usually some other software actively blocking the miner. Using a VPN may also help resolve this issue.
+
+---
+
+# The "Unexpected content type returned, usually due to being redirected. Do you need to login for internet access?" message
+
+This signifies the miner was able to establish a connection, but has received nonsense data against its expectations. The usual causes are:
+
+- You're connected to a public Wi-Fi hotspot, that usually displays a login page when trying to access any site.  
+- You're connected to a Proxy server, that requires authentication to proceed with further internet access.  
+- The miner is actively being redirected by other software - the usual culprit is Antivirus, Firewall, custom DNS (adblockers), and similar.  
+- Some corporate networks may use their own DNS, that redirect the miner to a "This site is blocked" stub site.
+
+The usual solution is to either use your browser to complete the login/authorization process before starting the miner, or simply use a different internet connection. Using a VPN may also help resolve this issue.
+
+---
+
 # Inventory dump
 
 The miner provides a way to dump all of the operational inventory information into a file. This is the most often used to troubleshoot issues that appear account-specific. The dump is done from the point of view of your account, which means it includes information such as:
@@ -19,7 +44,9 @@ To create the dump, you'll need to run the miner with the `--dump` argument to i
 
 When ran with that option, the miner should open as usual, load in the inventory state, and then automatically close afterwards. Once that happens, you should be able to find a `dump.dat` file in the miner's folder, for you to upload.
 
-# Clean reconnect
+---
+
+# Campaign got unlinked / Performing a clean reconnect
 
 A campaign that was previously linked may sometimes become unlinked after some time. You may also get unexpected errors during the linking process too. The usual cause of this is outdated or stale authorization/login information. The solution is to simply refresh the login information, by logging out and back into your Twitch account, as well as the campaign's associated game account, possibly disconnecting the accounts beforehand. To do this in order:
 
@@ -29,24 +56,3 @@ A campaign that was previously linked may sometimes become unlinked after some t
 - Finish the linking process - if no errors come into play, you should be good to go, with both accounts (re)linked together.
 
 Essentially, re-logging into each account first, before attempting to re-link, ensures fresh authorization tokens and no hidden errors will result in the process staying in an invalid state.
-
-# The "Cannot connect to Twitch, retrying in X seconds..." message
-
-This signifies the miner is unable the reach the `twitch.tv` site at this time. This can have several causes:
-
-- Your internet connection is down, usually due to restarting the router or not having Wi-Fi turned on.  
-- The miner is actively being blocked by other software - the usual culprit can be either Antivirus or Firewall, Adblockers (Pi-hole, Adguard, etc.), but also any Proxy and Relay-related software. The URL that's being blocked is displayed at the end of the message - check the software logs to see if that URL is being affected. You can also try temporarily disabling the software, to confirm that's really what's causing the issue.
-- On rare occasions, the entire Twitch site is down, which can also cause this message to appear.
-
-Getting this message a few times, usually is nothing to worry about. However, if you're consistently getting this message, even after restarting the miner, see if you can access the https://twitch.tv site from your browser, and watch streams / progress drops normally. If you can, it's usually some other software actively blocking the miner. Using a VPN may also help resolve this issue.
-
-# The "Unexpected content type returned, usually due to being redirected. Do you need to login for internet access?" message
-
-This signifies the miner was able to establish a connection, but has received nonsense data against its expectations. The usual causes are:
-
-- You're connected to a public Wi-Fi hotspot, that usually displays a login page when trying to access any site.  
-- You're connected to a Proxy server, that requires authentication to proceed with further internet access.  
-- The miner is actively being redirected by other software - the usual culprit is Antivirus, Firewall, custom DNS (adblockers), and similar.  
-- Some corporate networks may use their own DNS, that redirect the miner to a "This site is blocked" stub site.
-
-The usual solution is to either use your browser to complete the login/authorization process before starting the miner, or simply use a different internet connection. Using a VPN may also help resolve this issue.
